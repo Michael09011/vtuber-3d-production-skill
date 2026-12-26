@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+runtime/node_modules/
+*.blend
+*.blend1
+*.vrm
+*.vroid
+*.png
+*.jpg
+*.mp4
